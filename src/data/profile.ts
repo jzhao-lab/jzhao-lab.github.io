@@ -524,6 +524,20 @@ export const projects: ResearchProject[] = [
 ];
 
 export const awards = [
+    {
+    "year": "2027",
+    "text": "Forbes 30 Under 30 — Healthcare, selected by Forbes for contributions to wearable technologies for maternal healthcare.",
+    "links": [
+      {
+        "label": "Forbes profile",
+        "href": "https://www.forbes.com/profile/junyi-zhao-2/"
+      },
+      {
+        "label": "2027 Healthcare list",
+        "href": "https://www.forbes.com/30-under-30/2027/healthcare/"
+      }
+    ]
+  },
   {
     "year": "2025",
     "text": "AACYF Top 10 Outstanding Youth, awarded by the All-America Chinese Youth Federation for highlighting ten Chinese American youth who are pushing boundaries in their fields.",
