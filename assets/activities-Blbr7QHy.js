@@ -1,0 +1,1 @@
+import{j as i}from"./index-BzrNM3hw.js";import{d as t}from"./AcademicSections--KfZdEaJ.js";import{P as e}from"./PageHeading-Brh1v0p_.js";import"./mail-DU1WSrG5.js";function r(){return i.jsxs("main",{className:"min-h-screen",children:[i.jsx(e,{title:"Activities",subtitle:"Community outreach and STEM mentorship."}),i.jsx(t,{})]})}export{r as component};

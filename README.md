@@ -1,51 +1,42 @@
-# Junyi Zhao / Zhao Lab — GitHub Pages website
+# Complete Zhao Lab GitHub Pages website
 
-Ready-to-publish static website for **https://jzhao-lab.github.io/**.
-All seven pages, current styling, photos, research videos, publication PDFs, navigation, and research highlight controls are included. No build step, Lovable account, server, API key, or Node installation is needed to publish this package.
+Website: https://jzhao-lab.github.io/
+Repository: jzhao-lab/jzhao-lab.github.io
 
-## 1. Use the correct organization repository
+This is the full ready-built website, with individual HTML pages, styles, browser scripts, all local photos, research videos, and publication PDFs. It includes the latest Forbes award and featured Home news with the 150px-wide photo aligned with its links on desktop, plus both Google Search Console verification methods. No split archive, installation, build command, or application server is needed.
 
-In the **jzhao-lab** organization, create or open a public repository named exactly **jzhao-lab.github.io**. The complete repository name must be **jzhao-lab/jzhao-lab.github.io**. A differently named repository would normally publish under an additional path and is not the target for this package.
+## Upload using GitHub Desktop
 
-## 2. Put the files in the repository root
+1. Extract jzhao-lab-github-pages-full-v5.zip on your computer.
+2. In GitHub Desktop, clone jzhao-lab/jzhao-lab.github.io and open its local folder.
+3. Copy the CONTENTS of the extracted jzhao-lab.github.io folder into that cloned repository, replacing the previous website files. Include hidden .github and .nojekyll. index.html and assets must be directly at the repository root, not inside an extra folder.
+4. Remove old website-export.zip and website-export.zip.part-* files if present: this package publishes individual website files instead. Replace .github/workflows/deploy.yml with the supplied file. Remove a separate old pages.yml only if it also publishes this website, so just one Pages workflow runs. Preserve unrelated files and workflows and never delete the local .git directory.
+5. Commit and click Push origin on the main branch.
+6. In GitHub Settings → Pages → Build and deployment → Source, choose GitHub Actions.
+7. In Actions, wait for Publish website to GitHub Pages to succeed. Then open https://jzhao-lab.github.io/ and refresh.
 
-Extract this ZIP. Copy the **contents** of the extracted folder, including hidden `.github` and `.nojekyll`, to your repository root. `index.html`, `assets`, and `.github` must be directly at the top level, not inside another website folder. Keep all filenames and folders unchanged.
+Do not upload this outer ZIP itself to the repository. Upload its extracted contents using GitHub Desktop or your local Git client. The complete folder is about 195 MB, but every individual file is below GitHub’s 100 MB per-file limit. Browser uploads have lower limits and are not recommended for this full package.
 
-The complete package is about 195 MB unpacked. Use GitHub Desktop or your local Git client rather than uploading the ZIP itself or trying to upload all files through the browser. All individual files are below GitHub's 100 MB limit.
+## Included pages and files
 
-### With GitHub Desktop
+- index.html — Home
+- research/index.html — Research
+- publications/index.html — Publications
+- awards/index.html — Awards
+- news/index.html — News & Media
+- activities/index.html — Activities
+- join/index.html — Join us
+- profile/index.html — legacy redirect to Join us
+- 404.html — fallback page
+- assets/ — actual photos, videos, PDFs, JavaScript and CSS
+- .github/workflows/deploy.yml — automatic publishing after pushes to main
+- .nojekyll — keeps GitHub from processing the files as Jekyll
+- robots.txt and sitemap.xml — search-engine discovery
+- googleb15b0711ff8028a4.html — Google ownership-verification file
+- SHA256SUMS.txt — checksums for the package files
 
-1. Clone **jzhao-lab/jzhao-lab.github.io**.
-2. Copy the extracted website files into that local folder, including hidden files.
-3. Commit the changes in GitHub Desktop, then click **Push origin**. Use the **main** branch.
+The Google verification meta tag is included in the page heads. Keep the verification file permanently. After deployment, it should be available at https://jzhao-lab.github.io/googleb15b0711ff8028a4.html. This verifies Search Console ownership, not Google Analytics visitor tracking.
 
-If replacing an older website, remove its old website files first, preserving the local `.git` directory. Do not merge an old Jekyll site with this deployment.
+Photos, videos and PDFs do not rely on Lovable or the original personal website. Google Fonts and MapMyVisitors remain external services. The existing research slideshow controls and five-second rotation are preserved.
 
-## 3. Enable publishing
-
-In the repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. Open **Actions → Publish website to GitHub Pages** to see the publishing result. If you enabled Pages after the initial push, choose **Run workflow** on the `main` branch, or push another update.
-
-After the workflow succeeds, open **https://jzhao-lab.github.io/**. Publishing can take a few minutes. Organization administrators may need to allow GitHub Actions / Pages if those features are disabled by organization policy.
-
-Alternative: choose **Deploy from a branch**, then **main** and **/(root)** in Settings → Pages; all static files are already at the root. Use only one publishing method.
-
-## Pages and files
-
-- `/` — Home
-- `/research/` — Research
-- `/publications/` — Publications
-- `/awards/` — Awards
-- `/news/` — News
-- `/activities/` — Activities
-- `/join/` — Join us
-- `/profile/` — redirects to Join us
-- `assets/{home,join,research,activities,publications}/` — actual locally hosted media
-- `assets/*.js` and `assets/*.css` — browser scripts and styles
-- `404.html` — fallback for other addresses
-- `.github/workflows/pages.yml` — automatic publishing after pushes to main
-
-Media do not depend on Lovable or the original personal GitHub website. Publication article, university, social profile and photo-credit links remain external. Google Fonts and the MapMyVisitors service still require internet access; MapMyVisitors may require its own domain settings to accept your new address. Neither service requires a secret in this repository.
-
-This is the ready-built **deployment version**, not an editable React source project. It preserves the website as exported; for future content/design changes, regenerate a static package from the editable project rather than editing minified scripts. Search engines discover/index new sites separately from GitHub Pages publishing; indexing is not immediate.
-
-`SHA256SUMS.txt` records checksums for the supplied website files.
+This is a static deployment snapshot, not the editable React source project. Future content/design updates should be exported again from the editable project. GitHub publishing and Google search indexing are separate; a successful deployment does not guarantee immediate Google search results.

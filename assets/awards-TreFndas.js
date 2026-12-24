@@ -1,0 +1,1 @@
+import{j as r}from"./index-BzrNM3hw.js";import{e as s}from"./AcademicSections--KfZdEaJ.js";import{P as a}from"./PageHeading-Brh1v0p_.js";import"./mail-DU1WSrG5.js";function t(){return r.jsxs("main",{className:"min-h-screen",children:[r.jsx(a,{title:"Awards",subtitle:"Honors and recognition across research and academic work."}),r.jsx(s,{})]})}export{t as component};

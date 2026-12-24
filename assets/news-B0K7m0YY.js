@@ -1,0 +1,1 @@
+import{j as e}from"./index-BzrNM3hw.js";import{f as s}from"./AcademicSections--KfZdEaJ.js";import{P as t}from"./PageHeading-Brh1v0p_.js";import"./mail-DU1WSrG5.js";function a(){return e.jsxs("main",{className:"min-h-screen",children:[e.jsx(t,{title:"News & Media",subtitle:"Research in the news."}),e.jsx(s,{})]})}export{a as component};

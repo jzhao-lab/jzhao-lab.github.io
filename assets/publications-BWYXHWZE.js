@@ -1,0 +1,1 @@
+import{j as t}from"./index-BzrNM3hw.js";import{P as e}from"./AcademicSections--KfZdEaJ.js";import{P as i}from"./PageHeading-Brh1v0p_.js";import"./mail-DU1WSrG5.js";function r(){return t.jsxs("main",{className:"min-h-screen",children:[t.jsx(i,{title:"Publications",subtitle:"Journal articles, conference papers, and patents."}),t.jsx(e,{})]})}export{r as component};

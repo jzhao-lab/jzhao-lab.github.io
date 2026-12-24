@@ -1,0 +1,1 @@
+import{j as e}from"./index-BzrNM3hw.js";import{g as s}from"./AcademicSections--KfZdEaJ.js";import{P as r}from"./PageHeading-Brh1v0p_.js";import"./mail-DU1WSrG5.js";function i(){return e.jsxs("main",{className:"min-h-screen",children:[e.jsx(r,{title:"Research",subtitle:"Human-centered soft electronics for sensing, perception, and feedback."}),e.jsx(s,{})]})}export{i as component};
