@@ -157,6 +157,17 @@ export const Route = createRootRouteWithContext<{
       { name: "twitter:card", content: "summary" },
     ],
     links: [
+      {
+        rel: "icon",
+        type: "image/png",
+        sizes: "192x192",
+        href: "/favicon.png",
+      },
+      {
+        rel: "apple-touch-icon",
+        sizes: "192x192",
+        href: "/favicon.png",
+      },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",

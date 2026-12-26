@@ -24,7 +24,7 @@ jobs:
       - name: Assemble full website
         run: |
           mkdir -p "$RUNNER_TEMP/website"
-          cp index.html 404.html .nojekyll robots.txt sitemap.xml googleb15b0711ff8028a4.html "$RUNNER_TEMP/website/"
+          cp index.html 404.html .nojekyll favicon.png robots.txt sitemap.xml googleb15b0711ff8028a4.html "$RUNNER_TEMP/website/"
           cp -R assets research publications awards news activities join profile "$RUNNER_TEMP/website/"
           test -f "$RUNNER_TEMP/website/index.html"
       - name: Upload website
