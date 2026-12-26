@@ -13,10 +13,14 @@ export const Route = createFileRoute("/join")({
 
 function ContactCard() {
   return <aside aria-label="Research enquiries" className="rounded-2xl border bg-card/40 p-6">
-    <h2 className="text-xl font-semibold"></h2>
-    <p className="mt-4 font-semibold text-foreground">Junyi Zhao, Ph.D.</p>
-    <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground lg:whitespace-nowrap">Assistant Professor<br />Mechanical Engineering &amp; Electrical and Computer Engineering<br />University of Wisconsin&#8211;Madison</p>
-    <a href="mailto:junyi.zhao@wisc.edu" className="mt-2 inline-flex items-center gap-2 text-[13px] font-medium text-gold hover:underline"><Mail aria-hidden="true" className="size-3.5 shrink-0" />junyi.zhao@wisc.edu</a>
+    <div className="grid items-center gap-5 sm:grid-cols-[96px_minmax(0,1fr)]">
+      <img src="/favicon.png" alt="Zhao Lab logo" width={192} height={192} className="mx-auto size-24 rounded-xl object-contain sm:mx-0" />
+      <div>
+        <p className="font-semibold text-foreground">Junyi Zhao, Ph.D.</p>
+        <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">Assistant Professor<br />Mechanical Engineering &amp; Electrical and Computer Engineering<br />University of Wisconsin&#8211;Madison</p>
+        <a href="mailto:junyi.zhao@wisc.edu" className="mt-2 inline-flex items-center gap-2 text-[13px] font-medium text-gold hover:underline"><Mail aria-hidden="true" className="size-3.5 shrink-0" />junyi.zhao@wisc.edu</a>
+      </div>
+    </div>
   </aside>;
 }
 
