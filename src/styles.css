@@ -4,6 +4,30 @@
 
 @custom-variant dark (&:is(.dark *));
 
+.lab-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.lab-icon {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .lab-head {
+    gap: 24px;
+  }
+
+  .lab-icon {
+    width: 160px;
+    height: 160px;
+  }
+}
+
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
