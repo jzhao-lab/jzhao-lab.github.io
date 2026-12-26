@@ -1,5 +1,5 @@
 export function academicHead(title: string, description: string, path: string) {
-  const pageTitle = `${title} — Junyi Zhao`;
+  const pageTitle = title.startsWith("Junyi Zhao") ? title : `${title} — Junyi Zhao`;
   return {
     meta: [
       { title: pageTitle },
