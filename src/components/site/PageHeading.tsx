@@ -4,7 +4,7 @@ export function PageHeading({ title, subtitle, aside, lab = false }: { title: st
   return <header className="mx-auto max-w-5xl border-b border-border px-6 pb-10 pt-36 md:pt-44">
     <div className={aside ? "grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_440px]" : undefined}>
       {lab ? <div className="lab-head">
-        <img src="/assets/join/zhao-lab-icon.png" alt="Zhao Lab icon" width={1920} height={1920} className="lab-icon" />
+        <img src="/assets/join/zhao-lab-icon.png" alt="Zhao Lab icon" width={160} height={160} className="lab-icon" />
         <div>
           <p className="mb-3 text-sm leading-relaxed uppercase text-gold">ZHAO LAB - UNIVERSITY OF WISCONSIN-MADISION</p>
           <h1 className="font-serif text-4xl text-foreground md:text-5xl">{title}</h1>
